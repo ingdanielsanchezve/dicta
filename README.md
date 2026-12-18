@@ -18,7 +18,9 @@ Necesitas un Mac con chip de Apple (M1 o posterior) y macOS 14 o posterior.
 
 Dentro del .dmg está la guía «Cómo instalar Dicta», con dibujos de cada paso.
 
-**Si ya tenías Dicta:** al abrir esta versión, el asistente te vuelve a pedir el **Micrófono** y el permiso para **escribir por ti**. Es una sola vez: la app ahora va firmada y notarizada por Apple, y el Mac la trata como nueva.
+Dicta se actualiza sola.
+
+**Si tenías la 0.1.4 o anterior:** el asistente te vuelve a pedir el **Micrófono** y el permiso para **escribir por ti**, una sola vez, porque desde la 0.1.5 la app va firmada y notarizada por Apple. **Si tenías la 0.1.5:** instala esta a mano una última vez; desde aquí Dicta se actualiza sola.
 
 ## Usar
 
@@ -52,7 +54,9 @@ Sal de Dicta desde su menú y arrástrala de Aplicaciones a la Papelera. Si quie
 
 Dicta types what you say, in any Mac app. Hold the **right ⌥** key, talk, and let go: the text appears where your cursor is. Everything runs on your Mac, with no account and no audio sent anywhere. If you use Claude Code, Dicta can also read its replies aloud.
 
-**Install** (Apple silicon, macOS 14+): open the .dmg and drag **Dicta** to **Applications**. Open it; the first time, your Mac asks whether you want to open an app downloaded from the internet: click **Open**. Then follow the helper: it downloads speech recognition (about 550 MB, once) and asks for the **Microphone** and for permission to **type for you**: Settings opens in the right place; find Dicta and turn it on. **Already had Dicta?** This version asks for both permissions again, once: it is now signed and notarized by Apple, so your Mac sees it as a new app.
+**Install** (Apple silicon, macOS 14+): open the .dmg and drag **Dicta** to **Applications**. Open it; the first time, your Mac asks whether you want to open an app downloaded from the internet: click **Open**. Then follow the helper: it downloads speech recognition (about 550 MB, once) and asks for the **Microphone** and for permission to **type for you**: Settings opens in the right place; find Dicta and turn it on. **Coming from 0.1.4 or earlier?** It asks for both permissions again, once, because since 0.1.5 it is signed and notarized by Apple. **From 0.1.5?** Install this one by hand one last time; from now on Dicta updates itself.
+
+Dicta updates itself.
 
 **Use:** hold the right ⌥, talk, let go. Speak your language: Dicta recognizes it on its own. The menu has the translation language, an alternative shortcut (hold ⌃⌥D), **Connect to Claude Code to hear its replies…**, **Open at login**, **Set up again…** and Quit.
 
