@@ -6,21 +6,6 @@ Si usas Claude Code, Dicta también puede leerte sus respuestas en voz alta.
 
 **[⬇ Descargar Dicta](https://github.com/ingdanielsanchezve/dicta/releases/latest/download/Dicta.dmg)** · **[⬇ Download Dicta](https://github.com/ingdanielsanchezve/dicta/releases/latest/download/Dicta.dmg)**
 
-> [!IMPORTANT]
-> **¿Al abrir Dicta sale «No se abrió "Dicta"»?** Es normal la primera vez. Ciérralo con el botón **gris** de abajo (el azul la tira a la papelera) y ve a **Ajustes del Sistema › Privacidad y seguridad**: baja hasta el final y pulsa **Abrir igualmente**.
->
-> <img src="docs/aviso-primera-apertura.png" alt="Aviso de macOS al abrir Dicta: pulsa Done, no Move to Trash" width="440">
->
-> Sale otro aviso, «¿Abrir "Dicta"?», con tres botones. Pulsa **Abrir igualmente**: el botón **del medio**, nunca el azul.
->
-> <img src="docs/confirmar-abrir.png" alt="Aviso de macOS «Open Dicta?»: pulsa Open Anyway, el botón del medio, no Move to Trash" width="440">
->
-> Por último, confirma con **Touch ID** o pulsa **Use Password…** y escribe la contraseña del Mac. Solo se hace una vez.
->
-> <img src="docs/touchid.png" alt="Aviso de macOS que pide Touch ID o la contraseña para abrir Dicta" width="300">
->
-> **Warning on first open?** Close it with the **gray** button (the blue one trashes the app), then go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. In the next warning, “Open "Dicta"?”, click **Open Anyway** again: the **middle** button, never the blue one. Then confirm with **Touch ID** or **Use Password…**. Only once.
-
 *English below.*
 
 ## Instalar
@@ -28,19 +13,12 @@ Si usas Claude Code, Dicta también puede leerte sus respuestas en voz alta.
 Necesitas un Mac con chip de Apple (M1 o posterior) y macOS 14 o posterior.
 
 1. Descarga **Dicta.dmg** con el enlace de arriba, ábrelo y arrastra **Dicta** a la carpeta **Applications**.
-2. Abre Dicta desde Aplicaciones. La primera vez, el Mac avisa de que no puede comprobarla, porque Dicta no se vende a través de Apple. Ciérralo con el botón **gris** de abajo, no con el azul: el azul la tira a la papelera.
-3. Ve a **Ajustes del Sistema › Privacidad y seguridad**, baja hasta el final y pulsa **Abrir igualmente**. En el aviso que sale, «¿Abrir "Dicta"?», pulsa otra vez **Abrir igualmente**: el botón **del medio**, nunca el azul.
-
-   <img src="docs/confirmar-abrir.png" alt="Aviso de macOS «Open Dicta?»: pulsa Open Anyway, el botón del medio, no Move to Trash" width="440">
-
-   Después confirma con **Touch ID** o pulsa **Use Password…** y escribe la contraseña del Mac.
-
-   <img src="docs/touchid.png" alt="Aviso de macOS que pide Touch ID o la contraseña para abrir Dicta" width="300">
-
-   En macOS 14 basta con hacer clic derecho en Dicta › **Abrir** › **Abrir**.
-4. Sigue al asistente, pantalla a pantalla. Descarga el reconocimiento de voz (unos 550 MB, solo la primera vez) y te pide el **Micrófono** y permiso para **escribir por ti**: Ajustes se abre en el sitio justo; busca Dicta y enciéndela.
+2. Abre Dicta desde Aplicaciones. La primera vez, el Mac te pregunta si quieres abrir una app descargada de internet: pulsa **Abrir**.
+3. Sigue al asistente, pantalla a pantalla. Descarga el reconocimiento de voz (unos 550 MB, solo la primera vez) y te pide el **Micrófono** y permiso para **escribir por ti**: Ajustes se abre en el sitio justo; busca Dicta y enciéndela.
 
 Dentro del .dmg está la guía «Cómo instalar Dicta», con dibujos de cada paso.
+
+**Si ya tenías Dicta:** al abrir esta versión, el asistente te vuelve a pedir el **Micrófono** y el permiso para **escribir por ti**. Es una sola vez: la app ahora va firmada y notarizada por Apple, y el Mac la trata como nueva.
 
 ## Usar
 
@@ -67,8 +45,6 @@ Sal de Dicta desde su menú y arrástrala de Aplicaciones a la Papelera. Si quie
 ## Si algo falla
 
 - **No escribe nada:** menú de Dicta › **Configurar de nuevo…**. El asistente te enseña qué permiso falta.
-- **El Mac no deja abrirla y no sale «Abrir igualmente»:** vuelve a intentar abrirla y repite el paso 3; el botón solo aparece durante una hora más o menos.
-- **Plan B (Terminal):** `xattr -dr com.apple.quarantine /Applications/Dicta.app` y vuelve a abrirla.
 
 ---
 
@@ -76,7 +52,7 @@ Sal de Dicta desde su menú y arrástrala de Aplicaciones a la Papelera. Si quie
 
 Dicta types what you say, in any Mac app. Hold the **right ⌥** key, talk, and let go: the text appears where your cursor is. Everything runs on your Mac, with no account and no audio sent anywhere. If you use Claude Code, Dicta can also read its replies aloud.
 
-**Install** (Apple silicon, macOS 14+): open the .dmg and drag **Dicta** to **Applications**. Open it; the first time the Mac warns it can’t check it. Go to **System Settings › Privacy & Security**, scroll down and click **Open Anyway**. In the next warning, “Open "Dicta"?”, click **Open Anyway** again: the **middle** button, never the blue one. Then confirm with **Touch ID** or **Use Password…** (on macOS 14: right-click › **Open** › **Open**). Then follow the helper: it downloads speech recognition (about 550 MB, once) and asks for the **Microphone** and for permission to **type for you**: Settings opens in the right place; find Dicta and turn it on.
+**Install** (Apple silicon, macOS 14+): open the .dmg and drag **Dicta** to **Applications**. Open it; the first time, your Mac asks whether you want to open an app downloaded from the internet: click **Open**. Then follow the helper: it downloads speech recognition (about 550 MB, once) and asks for the **Microphone** and for permission to **type for you**: Settings opens in the right place; find Dicta and turn it on. **Already had Dicta?** This version asks for both permissions again, once: it is now signed and notarized by Apple, so your Mac sees it as a new app.
 
 **Use:** hold the right ⌥, talk, let go. Speak your language: Dicta recognizes it on its own. The menu has the translation language, an alternative shortcut (hold ⌃⌥D), **Connect to Claude Code to hear its replies…**, **Open at login**, **Set up again…** and Quit.
 
@@ -86,5 +62,5 @@ Dicta types what you say, in any Mac app. Hold the **right ⌥** key, talk, and 
 
 **Uninstall:** quit Dicta and drag it to the Trash; delete `~/Library/Application Support/Dicta` to remove the model too.
 
-**If something goes wrong:** menu › **Set up again…**. If the Mac won’t open it: repeat the Privacy & Security step, or as a last resort run `xattr -dr com.apple.quarantine /Applications/Dicta.app`.
+**If something goes wrong:** menu › **Set up again…**.
 
