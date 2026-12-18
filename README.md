@@ -28,7 +28,7 @@ Pressay se actualiza sola.
 
 - **Dictar:** mantén pulsada la **⌥ derecha**, habla y suelta. Habla en tu idioma: Pressay lo reconoce solo.
 - Si la ⌥ derecha no te va bien, en el menú hay un atajo alternativo: mantener **⌃⌥D**.
-- **Menú** (icono de la onda, arriba a la derecha): idioma de la traducción, modelo, «Conectar con Claude Code para que te lea sus respuestas…» (y, una vez conectada, lectura en voz alta, voz y velocidad), «Abrir al iniciar sesión», «Configurar de nuevo…» y Salir.
+- **Menú** (icono de la onda, arriba a la derecha): idioma de la traducción, modelo, «Conectar con Claude Code para que te lea sus respuestas…» (y, una vez conectada, lectura en voz alta, voz y velocidad), «Abrir al iniciar sesión», «Configurar de nuevo…», «Guía de uso…» y Salir.
 
 ### Traducir al dictar
 
@@ -36,7 +36,7 @@ Mantén pulsadas **⌘ y ⌥ derechas** a la vez, habla en tu idioma y suelta: P
 
 ### Claude Code (opcional)
 
-Primero hay que conectar: en el menú de Pressay, **Conectar con Claude Code para que te lea sus respuestas…** instala el plugin y te avisa. Hasta entonces, «Leer respuestas de Claude en voz alta», la voz y la velocidad salen en gris. Ya conectada, el menú dice «✓ Conectado con Claude Code»: enciende la lectura ahí, o escribe `/voz on` en Claude Code (`/voz off` para apagarla), y reinicia Claude Code. Cuando envías un mensaje nuevo, la lectura se corta.
+Primero hay que conectar: en el menú de Pressay, **Conectar con Claude Code para que te lea sus respuestas…** instala el plugin y te avisa. Al conectar aparecen en el menú «Leer respuestas de Claude en voz alta», la voz y la velocidad: enciende ahí la lectura, o escribe `/voz on` en Claude Code (`/voz off` para apagarla), y reinicia Claude Code. Cuando envías un mensaje nuevo, la lectura se corta. Para cortarla, pulsa ⌥ + .
 
 ## Privacidad
 
@@ -62,11 +62,11 @@ Pressay updates itself.
 
 **Pressay used to be called Dicta.** If you already had it, it updates itself to Pressay and keeps its permissions, the downloaded model and the Claude Code connection; in Applications it is renamed Pressay.
 
-**Use:** hold the right ⌥, talk, let go. Speak your language: Pressay recognizes it on its own. The menu has the translation language, an alternative shortcut (hold ⌃⌥D), **Connect to Claude Code to hear its replies…**, **Open at login**, **Set up again…** and Quit.
+**Use:** hold the right ⌥, talk, let go. Speak your language: Pressay recognizes it on its own. The menu has the translation language, an alternative shortcut (hold ⌃⌥D), **Connect to Claude Code to hear its replies…**, **Open at login**, **Set up again…**, **User Guide…** and Quit.
 
 **Translate as you dictate:** hold the **right ⌘ and ⌥** together, speak your language and let go: Pressay types it translated. Choose the language in the menu under **Translate into** (English by default; Spanish if your Mac is in English). The first time, your Mac downloads that language: click **Download** in the window that appears. It all happens on your Mac, with Apple’s translation; if it can’t translate, it types the original. Needs **macOS 15 or later**; on macOS 14, ⌘ ⌥ dictates without translating.
 
-**Claude Code (optional):** connect first with **Connect to Claude Code to hear its replies…** in the menu. Until then, “Read Claude’s replies aloud”, the voice and the reading speed are grayed out. Once connected, the menu shows “✓ Connected to Claude Code”: turn reading on there, or type `/voz on` in Claude Code (`/voz off` to turn it off), and restart Claude Code.
+**Claude Code (optional):** connect first with **Connect to Claude Code to hear its replies…** in the menu. Once connected, the menu shows “Read Claude’s replies aloud”, the voice and the reading speed: turn reading on there, or type `/voz on` in Claude Code (`/voz off` to turn it off), and restart Claude Code. To stop the reading, press ⌥ + .
 
 **Uninstall:** quit Pressay and drag it to the Trash; delete `~/Library/Application Support/Dicta` (it keeps Pressay’s former name) to remove the model too.
 
